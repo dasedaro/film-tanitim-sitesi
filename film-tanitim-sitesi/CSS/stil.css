@@ -1,0 +1,174 @@
+/* Tüm elemanlarda kutu sınırlarını tutarlı hesaplamak için */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #141720;
+  color: #f1f3f8;
+  line-height: 1.5;
+}
+
+.ust-bolum {
+  background-color: #1f2433;
+  padding: 24px;
+  text-align: center;
+  border-bottom: 2px solid #e05a47;
+}
+
+.ust-bolum h1 {
+  margin: 0 0 8px 0;
+}
+
+.menu-cubugu {
+  background-color: #262c3f;
+}
+
+.menu-cubugu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.menu-cubugu li a {
+  display: block;
+  padding: 14px 20px;
+  color: #f1f3f8;
+  text-decoration: none;
+}
+
+.menu-cubugu li a:hover {
+  background-color: #e05a47;
+  color: #ffffff;
+}
+.menu-cubugu li a.aktif {
+  background-color: #e05a47;
+  color: #ffffff;
+}
+.ana-icerik {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* Mobil öncelikli (mobile-first) esnek yerleşim */
+.vitrin {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.film-ozet,
+.afis-kutu,
+.form-kapsayici,
+.kisa-notlar {
+  background-color: #1f2433;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #323a52;
+}
+
+.afis-kutu {
+  text-align: center;
+}
+
+.afis-kutu img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.buton-link,
+.gonder-buton {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background-color: #e05a47;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.buton-link:hover,
+.gonder-buton:hover {
+  background-color: #c44635;
+}
+
+.film-tablosu {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.film-tablosu th,
+.film-tablosu td {
+  border: 1px solid #323a52;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.film-tablosu th {
+  background-color: #2a3146;
+}
+
+.form-satiri {
+  margin-bottom: 14px;
+}
+
+.form-satiri label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-satiri input[type="text"],
+.form-satiri input[type="email"],
+.form-satiri select,
+.form-satiri textarea {
+  width: 100%;
+  max-width: 480px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #495373;
+  background-color: #141720;
+  color: #f1f3f8;
+}
+.menu-cubugu li a.aktif {
+  background-color: #e05a47;
+  color: #ffffff;
+}
+
+.alt-bilgi {
+  background-color: #1f2433;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+  border-top: 1px solid #323a52;
+}
+
+.alt-bilgi a {
+  color: #f1f3f8;
+}
+
+/* Geniş ekranlarda iki sütunlu düzen */
+@media (min-width: 768px) {
+  .vitrin {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .film-ozet {
+    flex: 2;
+  }
+
+  .afis-kutu {
+    flex: 1;
+  }
+}
